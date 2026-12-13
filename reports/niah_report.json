@@ -1,0 +1,133 @@
+{
+  "pytorch_64k_T1_T2_T3": [
+    {
+      "context_length": 65536,
+      "depth_frac": 0.1,
+      "yarn_preset": "coding_262k_default",
+      "scores_by_t": {
+        "T1": 1.0,
+        "T2": 1.0,
+        "T3": 1.0
+      }
+    },
+    {
+      "context_length": 65536,
+      "depth_frac": 0.5,
+      "yarn_preset": "coding_262k_default",
+      "scores_by_t": {
+        "T1": 1.0,
+        "T2": 1.0,
+        "T3": 1.0
+      }
+    },
+    {
+      "context_length": 65536,
+      "depth_frac": 0.9,
+      "yarn_preset": "coding_262k_default",
+      "scores_by_t": {
+        "T1": 1.0,
+        "T2": 1.0,
+        "T3": 1.0
+      }
+    }
+  ],
+  "server_64k_to_1m": [
+    {
+      "context_length": 65536,
+      "depth_frac": 0.1,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-252745",
+      "think_truncated": false
+    },
+    {
+      "context_length": 65536,
+      "depth_frac": 0.5,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-709382",
+      "think_truncated": false
+    },
+    {
+      "context_length": 65536,
+      "depth_frac": 0.9,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-255368",
+      "think_truncated": false
+    },
+    {
+      "context_length": 262144,
+      "depth_frac": 0.1,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-848992",
+      "think_truncated": false
+    },
+    {
+      "context_length": 262144,
+      "depth_frac": 0.5,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-120482",
+      "think_truncated": false
+    },
+    {
+      "context_length": 262144,
+      "depth_frac": 0.9,
+      "yarn_preset": "coding_262k_default",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-720049",
+      "think_truncated": false
+    },
+    {
+      "context_length": 524288,
+      "depth_frac": 0.1,
+      "yarn_preset": "long_512k_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-252745",
+      "think_truncated": false
+    },
+    {
+      "context_length": 524288,
+      "depth_frac": 0.5,
+      "yarn_preset": "long_512k_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-709382",
+      "think_truncated": false
+    },
+    {
+      "context_length": 524288,
+      "depth_frac": 0.9,
+      "yarn_preset": "long_512k_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-255368",
+      "think_truncated": false
+    },
+    {
+      "context_length": 1048576,
+      "depth_frac": 0.1,
+      "yarn_preset": "long_1m_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-252745",
+      "think_truncated": false
+    },
+    {
+      "context_length": 1048576,
+      "depth_frac": 0.5,
+      "yarn_preset": "long_1m_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-709382",
+      "think_truncated": false
+    },
+    {
+      "context_length": 1048576,
+      "depth_frac": 0.9,
+      "yarn_preset": "long_1m_yarn",
+      "passed": true,
+      "output_preview": "AGENT-PASSKEY-255368",
+      "think_truncated": false
+    }
+  ],
+  "parity_gate_max_drop": 0.02
+}

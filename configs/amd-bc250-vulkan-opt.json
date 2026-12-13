@@ -1,0 +1,33 @@
+{
+  "name": "amd-bc250-vulkan-opt",
+  "description": "Fastest verified AMD BC-250 Vulkan preset (16 GiB unified GDDR6, Mesa RADV)",
+  "env": {
+    "radv_enable_unified_heap_on_apu": "true"
+  },
+  "cmd": [
+    "./build-vulkan/bin/llama-server",
+    "-m", "./Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+    "--loop-sidecar", "./looped-qwen38-bonsai-agent-sidecar.gguf",
+    "--lora", "./looped-qwen38-bonsai-agent-sidecar.blk64_lora.gguf",
+    "--loop-passes", "2",
+    "-c", "24576",
+    "-ngl", "99",
+    "-fa", "on",
+    "-ub", "1024",
+    "-ctk", "f16",
+    "-ctv", "f16",
+    "--spec-type", "draft-mtp",
+    "--spec-draft-n-max", "1",
+    "--min-p", "0",
+    "-np", "1",
+    "--cache-type-k-draft", "q8_0",
+    "--cache-type-v-draft", "q8_0",
+    "--temp", "0.6",
+    "--top-p", "0.95",
+    "--top-k", "20",
+    "--loop-cd-omega", "0.15",
+    "--loop-cd-think-only",
+    "--host", "127.0.0.1",
+    "--port", "10001"
+  ]
+}
